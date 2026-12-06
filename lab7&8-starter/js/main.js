@@ -9,12 +9,14 @@
 // - Dark mode button (#themeBtn): switch data-bs-theme on <html>
 //   between "light" and "dark", change its text, and update aria-pressed.
 
+//changes page heading
 const title = document.querySelector("#pageTitle");
-title.textContent = "Campus Cafe Menu";
+title.textContent = "Campus Cafe Menu.";
 
 const note = document.querySelector("#note");
 const noteBtn = document.querySelector("#noteBtn");
 
+//hides or shows the welcome note 
 noteBtn.addEventListener("click", () => {
     const isHidden = note.classList.toggle("d-none");
     noteBtn.textContent = isHidden ? "Show note" : "Hide note";
@@ -22,7 +24,7 @@ noteBtn.addEventListener("click", () => {
 });
 
 const themeBtn = document.querySelector("#themeBtn");
-
+//switches from light and dark mode
 themeBtn.addEventListener("click", () => {
     const root = document.documentElement;
     const goDark = root.getAttribute("data-bs-theme") !== "dark";
@@ -63,7 +65,7 @@ function cardHTML(item) {
         </div>
     </div>`;
 }
-
+//displays menu cards
 const tourList = document.querySelector("#tourList");
 tourList.innerHTML = items.map(cardHTML).join("");
 
@@ -71,7 +73,7 @@ const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
 savedCount.setAttribute("role", "status");
-
+//toggles saved items and updates save count
 tourList.addEventListener("click", event => {
     const btn = event.target.closest(".save-btn");
     if (!btn) return;

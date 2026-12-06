@@ -12,7 +12,7 @@ function show(text) {
 
 // Task 1: Variables
 const studentName = "Rachel";
-const city = "Toronto"
+const city = "Toronto";
 let visits = 0;
 visits = visits + 1;
 show(`Hello, ${studentName} from ${city}. Visits: ${visits}.`);
