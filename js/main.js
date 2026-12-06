@@ -1,5 +1,6 @@
 // Lab 7 &8: Campus Cafe page (index.html). Test after each step.
 // If you use an AI tool, describe how you used it in a comment here.
+// Used ChatGPT to help resolve the GitHub Pages 404 error by identifying and correcting the nested folder structure.
 
 // PART B: CHANGE THE PAGE
 // - Set the h1 (#pageTitle) text to a title of your choice.
